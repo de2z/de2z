@@ -1,4 +1,4 @@
-## Hi, I'm Dede Kurniawan Kadek 👋
+## Hi, I'm Dede Kurniawan 👋
 
 Backend developer from Bali, Indonesia. I build reliable, maintainable APIs and server-side applications, working mainly with **PHP (Laravel)** and **Go**.
 
