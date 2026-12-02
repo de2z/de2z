@@ -31,6 +31,6 @@ A home-service platform that connects customers with service vendors in Bali.
 
 ### Contact
 
-📧 [dedekurniawan265@gmail.com](mailto:dedekurniawan265@gmail.com)
+📧 [work.dedekjurniawan@gmail.com](mailto:work.dedekjurniawan@gmail.com)
 <!-- Add your LinkedIn link here, for example: -->
 <!-- 💼 [LinkedIn](https://linkedin.com/in/your-username) -->
